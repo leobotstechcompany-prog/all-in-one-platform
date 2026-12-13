@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a32">
+  <title>RHIBMS-EATRY-PORTAL | Leo-Bots-Tech</title>
+  <link rel="icon" type="image/jpeg" href="../IMAGES/ICON.jpg">
+  <link rel="stylesheet" href="restaurant.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="restaurant.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="../IMAGES/EATRY%20LOGO.jpg" alt="Leo-Bots-Tech Eatery Portal logo"><span>RHIBMS-EATRY-PORTAL<small>LEO-BOTS-TECH</small></span></a>
+    <div class="system-nav-buttons" role="group" aria-label="Platform navigation">
+      <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+      <button type="button" data-navigation-target="index.html">Home</button>
+      <button type="button" data-navigation-target="platform-guide.html">Platform Guide</button>
+      <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">RHIBMS-EATRY-PORTAL</span>
+        <h1>Today’s food,<br><em>at a glance.</em></h1>
+        <p>Students and lecturers can check what the eatery has available. Turn on browser alerts to hear when the manager publishes a menu update.</p>
+        <a class="notify-button menu-jump" href="#menu-heading">See today’s food <span aria-hidden="true">↓</span></a>
+        <button class="notify-button" id="enable-notifications" type="button">Turn on menu notifications</button>
+        <p class="notification-note" id="notification-status" role="status" aria-live="polite">Menu updates appear here. Browser alerts are optional and only work while this portal is open.</p>
+      </div>
+      <aside class="notice-card"><span class="notice-label">LATEST EATERY UPDATE</span><p id="latest-announcement">Loading the latest menu update…</p><time id="announcement-time"></time></aside>
+    </section>
+    <section class="menu-section" aria-labelledby="menu-heading">
+      <div class="section-heading"><div><span class="eyebrow">PUBLISHED BY THE EATERY</span><h2 id="menu-heading">Available food</h2></div><span id="menu-updated" class="muted"></span></div>
+      <div id="menu-grid" class="menu-grid" aria-live="polite"><p class="muted">Loading the menu…</p></div>
+    </section>
+    <section class="manager-section" aria-labelledby="manager-heading">
+      <div class="section-heading"><div><span class="eyebrow">STAFF ACCESS</span><h2 id="manager-heading">Eatery manager</h2></div></div>
+      <form id="manager-login" class="manager-card">
+        <p>Sign in to publish the current menu and notify portal visitors.</p>
+        <label>Manager password<input id="manager-password" type="password" autocomplete="current-password" required></label>
+        <button class="primary-button" type="submit">Sign in</button>
+      </form>
+      <section id="manager-dashboard" class="manager-dashboard" hidden>
+        <div class="manager-dashboard-bar">
+          <p>Signed in as eatery manager · <span id="manager-today"></span></p>
+          <button class="quiet-button" id="manager-logout" type="button">Sign out</button>
+        </div>
+        <div class="manager-tabs" role="group" aria-label="Manager dashboard">
+          <button id="daily-meals-tab" class="manager-tab active" type="button" aria-pressed="true">Daily meals</button>
+          <button id="sales-tab" class="manager-tab" type="button" aria-pressed="false">Track sales</button>
+        </div>
+        <section id="daily-meals-panel" class="manager-panel">
+          <form id="manager-editor" class="manager-card">
+            <p>Update today’s meals and publish availability for students and lecturers.</p>
+            <div id="menu-editor" class="menu-editor"></div>
+            <button class="quiet-button" id="add-menu-item" type="button">+ Add food item</button>
+            <label>Update message <span class="muted">(optional)</span><input id="announcement-message" maxlength="240" placeholder="e.g. Fresh vegetable stew is now available."></label>
+            <button class="primary-button" type="submit">Publish today’s meals and notify</button>
+          </form>
+        </section>
+        <section id="sales-panel" class="manager-panel" hidden>
+          <div class="sales-toolbar">
+            <label for="sales-date">Sales date<input id="sales-date" type="date" required></label>
+            <p>Enter the number sold for each meal. Revenue is calculated using the saved XAF unit price.</p>
+          </div>
+          <div class="sales-summary">
+            <article><span>Total revenue</span><strong id="sales-total-revenue">0 XAF</strong></article>
+            <article><span>Meals sold</span><strong id="sales-total-units">0</strong></article>
+          </div>
+          <form id="sales-form" class="manager-card">
+            <div id="sales-editor" class="sales-editor"><p class="empty-state">Loading sales…</p></div>
+            <button id="save-sales" class="primary-button" type="submit">Save daily sales</button>
+          </form>
+        </section>
+      </section>
+      <p class="manager-status" id="manager-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><a href="systems.html">Leo-Bots-Tech All Systems</a><span>Menu alerts are browser notifications while this portal remains open; background push is not configured.</span></footer>
+</body>
+</html>

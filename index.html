@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a32">
+  <title>Leo-Bots-Tech | Home</title>
+  <link rel="icon" type="image/jpeg" href="../IMAGES/HOME%20LOGO.jpg">
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="navigation.js" defer></script>
+  <script src="landing.js" defer></script>
+</head>
+<body>
+  <header class="landing-header">
+    <a class="landing-brand" href="index.html">
+      <img src="../IMAGES/HOME%20LOGO.jpg" alt="">
+      <span><strong>Leo-Bots-Tech</strong><small>CONNECTED CAMPUS SERVICES</small></span>
+    </a>
+    <div class="system-nav-buttons" role="group" aria-label="Platform pages">
+      <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+      <button type="button" data-navigation-target="about.html">About Leo-Bots-Tech</button>
+      <button type="button" data-navigation-target="feedback.html">Feedback</button>
+      <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="landing-hero">
+      <div class="hero-copy">
+        <span class="eyebrow">WELCOME TO LEO-BOTS-TECH</span>
+        <h1>One platform.<br><em>More connected campus life.</em></h1>
+        <p>Access practical tools for academic reporting, campus food updates, class notifications, and personal study planning—all from one home.</p>
+        <div class="hero-actions">
+          <button class="hero-button" type="button" data-navigation-target="systems.html#systems">Explore All Systems <span aria-hidden="true">→</span></button>
+          <button class="secondary-hero-button" type="button" data-navigation-target="platform-guide.html">How to navigate</button>
+        </div>
+      </div>
+      <div class="hero-art platform-carousel" id="platform-slideshow" role="region" aria-label="Leo-Bots-Tech platform slideshow" aria-roledescription="carousel">
+        <div class="platform-slides" aria-live="off">
+          <article class="platform-slide" data-platform-slide aria-label="1 of 5: Main platform">
+            <div class="slide-logo-frame"><img src="../IMAGES/HOME%20LOGO.jpg" alt="Leo-Bots-Tech all-in-one platform logo"></div>
+            <div class="slide-copy">
+              <span class="slide-eyebrow">MAIN SYSTEM</span>
+              <h2>Leo-Bots-Tech</h2>
+              <p>Start here to explore the connected campus services.</p>
+            </div>
+            <button class="slide-action" type="button" data-navigation-target="systems.html#systems">Explore All Systems <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="platform-slide" data-platform-slide aria-label="2 of 5: HND Report Builder" hidden>
+            <div class="slide-logo-frame"><img src="../IMAGES/ICON.jpg" alt="Leo-Bots-Tech HND Report Builder logo"></div>
+            <div class="slide-copy">
+              <span class="slide-eyebrow">ACADEMIC REPORTING</span>
+              <h2>HND Report Builder</h2>
+              <p>Build your internship report section by section.</p>
+            </div>
+            <button class="slide-action" type="button" data-navigation-target="report-builder.html">Open Report Builder <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="platform-slide" data-platform-slide aria-label="3 of 5: Eatery Portal" hidden>
+            <div class="slide-logo-frame"><img src="../IMAGES/EATRY%20LOGO.jpg" alt="Leo-Bots-Tech Eatery Portal logo"></div>
+            <div class="slide-copy">
+              <span class="slide-eyebrow">CAMPUS FOOD UPDATES</span>
+              <h2>RHIBMS-EATRY-PORTAL</h2>
+              <p>See available meals and updates from the eatery.</p>
+            </div>
+            <button class="slide-action" type="button" data-navigation-target="restaurant.html">Open Eatery Portal <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="platform-slide" data-platform-slide aria-label="4 of 5: Notification Portal" hidden>
+            <div class="slide-logo-frame"><img src="../IMAGES/NOTIFY%20LOGO.jpg" alt="Leo-Bots-Tech Notification Portal logo"></div>
+            <div class="slide-copy">
+              <span class="slide-eyebrow">CLASS REMINDERS</span>
+              <h2>RHIBMSCARE-Notification</h2>
+              <p>Upload class times and enable reminders before lessons.</p>
+            </div>
+            <button class="slide-action" type="button" data-navigation-target="notification.html">Open Notification Portal <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="platform-slide" data-platform-slide aria-label="5 of 5: Study Plan Portal" hidden>
+            <div class="slide-logo-frame"><img src="../IMAGES/STUDYILOGO.jpg" alt="RHIBMSCARE Study Plan Portal logo"></div>
+            <div class="slide-copy">
+              <span class="slide-eyebrow">PERSONAL STUDY PLANNING</span>
+              <h2>Study Plan Portal</h2>
+              <p>Fit study sessions around classes, activities, and chores.</p>
+            </div>
+            <button class="slide-action" type="button" data-navigation-target="study-plan.html">Open Study Plan Portal <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+        <div class="slideshow-controls" role="group" aria-label="Slideshow controls">
+          <button class="slide-arrow" type="button" data-slide-previous aria-label="Previous platform">‹</button>
+          <div class="slide-indicators" role="group" aria-label="Choose a platform">
+            <button type="button" data-slide-to="0" aria-label="Show main platform" aria-pressed="true"></button>
+            <button type="button" data-slide-to="1" aria-label="Show HND Report Builder" aria-pressed="false"></button>
+            <button type="button" data-slide-to="2" aria-label="Show Eatery Portal" aria-pressed="false"></button>
+            <button type="button" data-slide-to="3" aria-label="Show Notification Portal" aria-pressed="false"></button>
+            <button type="button" data-slide-to="4" aria-label="Show Study Plan Portal" aria-pressed="false"></button>
+          </div>
+          <button class="slide-arrow" type="button" data-slide-next aria-label="Next platform">›</button>
+          <button class="slide-pause" type="button" data-slide-toggle aria-pressed="false" aria-label="Pause the platform slideshow"><span data-pause-label>Pause</span></button>
+        </div>
+        <p class="visually-hidden" data-slide-announcement aria-live="polite" aria-atomic="true"></p>
+      </div>
+    </section>
+    <section class="platform-intro">
+      <span class="eyebrow">BUILT AROUND EVERYDAY NEEDS</span>
+      <h2>Useful services, in one place.</h2>
+      <p>Find the service that fits what you need today. Each system has its own focused portal and clear next steps.</p>
+      <div class="benefit-grid">
+        <article><span>01</span><h3>Academic support</h3><p>Organise your HND internship report and prepare it for review.</p></article>
+        <article><span>02</span><h3>Campus updates</h3><p>Check available food and see updates from the eatery.</p></article>
+        <article><span>03</span><h3>Study planning</h3><p>Generate a personal study timetable around your classes, activities, and chores.</p></article>
+      </div>
+    </section>
+    <section class="about-callout">
+      <div><span class="eyebrow">THE PEOPLE BEHIND THE PLATFORM</span><h2>Built by the Leo-Bots-Tech engineering team.</h2></div>
+      <button class="secondary-hero-button" type="button" data-navigation-target="about.html">Meet the Team <span aria-hidden="true">→</span></button>
+    </section>
+    <section class="feedback-callout">
+      <div><span class="eyebrow">HELP US IMPROVE</span><h2>Have an idea or something to report?</h2><p>Share feedback with the Leo-Bots-Tech team.</p></div>
+      <button class="secondary-hero-button" type="button" data-navigation-target="feedback.html">Share feedback <span aria-hidden="true">→</span></button>
+    </section>
+  </main>
+  <footer class="landing-footer"><span>Leo-Bots-Tech · Main system</span><span>Student and campus services in one connected platform.</span><a href="developer.html">Developer dashboard</a></footer>
+</body>
+</html>

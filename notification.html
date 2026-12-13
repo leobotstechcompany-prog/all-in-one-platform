@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a32">
+  <title>RHIBMSCARE-Notification Portal</title>
+  <link rel="icon" type="image/jpeg" href="../IMAGES/NOTIFY%20LOGO.jpg">
+  <link rel="stylesheet" href="notification.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="notification.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="../IMAGES/NOTIFY%20LOGO.jpg" alt="Leo-Bots-Tech Notification Portal logo"><span>RHIBMSCARE<small>NOTIFICATION PORTAL</small></span></a>
+    <div class="system-nav-buttons" role="group" aria-label="Platform navigation">
+      <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+      <button type="button" data-navigation-target="index.html">Home</button>
+      <button type="button" data-navigation-target="platform-guide.html">Platform Guide</button>
+      <button type="button" data-navigation-target="study-plan.html">Study Plan Portal</button>
+      <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">CLASS REMINDERS</span>
+        <h1>Know what’s next.<br><em>Arrive prepared.</em></h1>
+        <p>Upload your PDF or Word timetable and receive a browser reminder five minutes before each class.</p>
+        <a class="primary-button" href="#timetable-upload">Add your timetable <span aria-hidden="true">↓</span></a>
+        <p class="privacy-note">Your timetable stays in this browser. Reminders work while this portal is open and stop when class starts. Use the separate Study Plan Portal to build a study schedule around your activities.</p>
+      </div>
+      <aside class="hero-card">
+        <span class="notice-label">REMINDER WINDOW</span>
+        <strong>5 minutes</strong>
+        <p>Before the scheduled start time. No reminder is sent at or after the start.</p>
+      </aside>
+    </section>
+
+    <section class="steps" aria-label="How class reminders work">
+      <article><span>01</span><h2>Upload</h2><p>Choose a searchable PDF or Word (.docx) timetable.</p></article>
+      <article><span>02</span><h2>Review classes</h2><p>Check course times, lecturers, and rooms after the timetable is read.</p></article>
+      <article><span>03</span><h2>Opt in</h2><p>Allow browser notifications to get a reminder before class.</p></article>
+    </section>
+
+    <section id="timetable-upload" class="timetable-section" aria-labelledby="timetable-heading">
+      <div class="section-heading">
+        <div><span class="eyebrow">STUDENT TIMETABLE</span><h2 id="timetable-heading">Your classes</h2></div>
+        <span id="schedule-count" class="muted">No timetable uploaded</span>
+      </div>
+      <form id="timetable-form" class="upload-card">
+        <label for="timetable-file">Upload timetable (.pdf or .docx)</label>
+        <div class="upload-actions">
+          <input id="timetable-file" type="file" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+          <button type="submit" class="primary-button">Upload timetable</button>
+        </div>
+        <p>Use a table with a header row and one class per row. Include <code>day, start_time, course_name, lecturer</code>; <code>end_time, course_code, room</code> are optional. PDFs must contain selectable text, not scanned images.</p>
+      </form>
+
+      <div class="schedule-toolbar">
+        <p id="upload-status" role="status" aria-live="polite">Upload your timetable to get started.</p>
+        <button id="enable-reminders" class="secondary-button" type="button">Enable class reminders</button>
+      </div>
+      <div id="reminder-status" class="reminder-status" role="status" aria-live="polite">Browser reminders are optional. The portal must stay open for reminders to run.</div>
+      <div id="schedule-list" class="schedule-list"><p class="empty-state">Your timetable will appear here after upload.</p></div>
+      <button id="clear-timetable" class="clear-button" type="button" hidden>Clear saved notification timetable from this browser</button>
+    </section>
+  </main>
+  <footer><a href="systems.html">Leo-Bots-Tech All Systems</a><a href="study-plan.html">Open the separate Study Plan Portal</a><span>Class reminders are local browser notifications; WhatsApp and SMS delivery are not enabled.</span></footer>
+</body>
+</html>

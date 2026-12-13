@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a32">
+  <title>Share feedback | Leo-Bots-Tech</title>
+  <link rel="icon" type="image/jpeg" href="../IMAGES/HOME%20LOGO.jpg">
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="feedback.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="feedback.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="landing-header">
+    <a class="landing-brand" href="index.html">
+      <img src="../IMAGES/HOME%20LOGO.jpg" alt="">
+      <span><strong>Leo-Bots-Tech</strong><small>CONNECTED CAMPUS SERVICES</small></span>
+    </a>
+    <div class="system-nav-buttons" role="group" aria-label="Platform pages">
+      <button type="button" data-navigation-target="index.html">Home</button>
+      <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+      <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+    </div>
+  </header>
+  <main class="feedback-main">
+    <section class="feedback-card">
+      <span class="eyebrow">YOUR FEEDBACK MATTERS</span>
+      <h1>Help improve Leo-Bots-Tech.</h1>
+      <p>Share a suggestion, report a problem, or tell us what is working well. Your message is reviewed by the platform team.</p>
+      <form id="feedback-form">
+        <label for="feedback-category">Feedback type</label>
+        <select id="feedback-category" name="category" required>
+          <option value="suggestion">Suggestion</option>
+          <option value="issue">Problem or bug</option>
+          <option value="compliment">Something that works well</option>
+          <option value="other">Other</option>
+        </select>
+
+        <fieldset class="rating-fieldset">
+          <legend>Rate your experience</legend>
+          <div class="rating-options">
+            <label><input type="radio" name="rating" value="1" required><span>1</span></label>
+            <label><input type="radio" name="rating" value="2"><span>2</span></label>
+            <label><input type="radio" name="rating" value="3"><span>3</span></label>
+            <label><input type="radio" name="rating" value="4"><span>4</span></label>
+            <label><input type="radio" name="rating" value="5"><span>5</span></label>
+          </div>
+          <span class="field-hint">1 = needs improvement, 5 = excellent</span>
+        </fieldset>
+
+        <label for="feedback-message">Your feedback</label>
+        <textarea id="feedback-message" name="message" rows="6" maxlength="2000" required placeholder="Tell us what happened or what you would like to see."></textarea>
+
+        <label for="feedback-email">Contact email <span class="field-hint">(optional, only if you would like a reply)</span></label>
+        <input id="feedback-email" name="email" type="email" maxlength="254" autocomplete="email">
+
+        <div class="feedback-honeypot" aria-hidden="true">
+          <label for="feedback-website">Leave this field empty</label>
+          <input id="feedback-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <p class="feedback-privacy">Do not include passwords or sensitive personal information. Your feedback and optional contact email are visible only in the developer dashboard.</p>
+        <button class="hero-button" type="submit">Send feedback</button>
+        <p id="feedback-status" class="feedback-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="landing-footer">
+    <a href="index.html">Leo-Bots-Tech · Main system</a>
+    <a href="developer.html">Developer dashboard</a>
+  </footer>
+</body>
+</html>

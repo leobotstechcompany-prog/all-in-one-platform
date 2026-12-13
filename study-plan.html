@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a32">
+  <title>RHIBMSCARE Study Plan Portal</title>
+  <link rel="icon" type="image/jpeg" href="../IMAGES/STUDYILOGO.jpg">
+  <link rel="stylesheet" href="study-plan.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="study-plan.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="../IMAGES/STUDYILOGO.jpg" alt="RHIBMSCARE Study Plan Portal logo"><span>RHIBMSCARE<small>STUDY PLAN PORTAL</small></span></a>
+    <div class="system-nav-buttons" role="group" aria-label="Platform navigation">
+      <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+      <button type="button" data-navigation-target="index.html">Home</button>
+      <button type="button" data-navigation-target="platform-guide.html">Platform Guide</button>
+      <button type="button" data-navigation-target="notification.html">Notification Portal</button>
+      <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">PERSONAL STUDY PLANNING</span>
+        <h1>Make room for<br><em>what matters.</em></h1>
+        <p>Upload your class timetable, add your regular activities and house chores, and get a weekly study plan arranged around your real commitments.</p>
+        <a class="primary-button" href="#study-timetable-upload">Build my study plan <span aria-hidden="true">↓</span></a>
+        <p class="privacy-note">Your timetable and routine stay in this browser and are not sent to the server after parsing.</p>
+      </div>
+      <aside class="hero-card">
+        <span class="notice-label">AUTOMATIC SCHEDULING</span>
+        <strong>Classes + routine</strong>
+        <p>Study sessions avoid your class times and the activities you add below.</p>
+      </aside>
+    </section>
+
+    <section id="study-timetable-upload" class="study-section" aria-labelledby="study-timetable-heading">
+      <div class="section-heading">
+        <div><span class="eyebrow">YOUR CLASS SCHEDULE</span><h2 id="study-timetable-heading">Upload your timetable</h2></div>
+        <span id="schedule-count" class="muted">No timetable uploaded</span>
+      </div>
+      <form id="timetable-form" class="upload-card">
+        <label for="timetable-file">Timetable file (.pdf or .docx)</label>
+        <div class="upload-actions">
+          <input id="timetable-file" type="file" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+          <button type="submit" class="primary-button">Upload and build plan</button>
+        </div>
+        <p>Use a table with a header row and one class per row. Include <code>day, start_time, course_name, lecturer</code>; <code>end_time, course_code, room</code> are optional. PDFs must contain selectable text, not scanned images.</p>
+      </form>
+      <p id="upload-status" class="status-message" role="status" aria-live="polite">Upload your class timetable to get started.</p>
+      <div id="schedule-list" class="schedule-list"><p class="empty-state">Your uploaded classes will appear here.</p></div>
+
+      <section class="routine-section" aria-labelledby="routine-heading">
+        <div class="section-heading">
+          <div><span class="eyebrow">YOUR WEEKLY ROUTINE</span><h2 id="routine-heading">Activities and house chores</h2></div>
+          <span class="muted">Used only by this Study Plan Portal</span>
+        </div>
+        <p class="routine-intro">Add regular activities, work, meals, rest, or chores. Choose the days and times they usually happen; the planner will keep study sessions out of these blocks.</p>
+        <form id="routine-form" class="routine-form">
+          <div class="routine-fields">
+            <label class="routine-name" for="routine-title">Activity or chore
+              <input id="routine-title" name="title" type="text" maxlength="80" placeholder="e.g. House chores" required>
+            </label>
+            <label for="routine-start">Starts
+              <input id="routine-start" name="start" type="time" required>
+            </label>
+            <label for="routine-end">Ends
+              <input id="routine-end" name="end" type="time" required>
+            </label>
+          </div>
+          <fieldset class="routine-days">
+            <legend>Repeat on</legend>
+            <div class="day-checkboxes">
+              <label><input type="checkbox" name="routine-day" value="Monday"> Mon</label>
+              <label><input type="checkbox" name="routine-day" value="Tuesday"> Tue</label>
+              <label><input type="checkbox" name="routine-day" value="Wednesday"> Wed</label>
+              <label><input type="checkbox" name="routine-day" value="Thursday"> Thu</label>
+              <label><input type="checkbox" name="routine-day" value="Friday"> Fri</label>
+              <label><input type="checkbox" name="routine-day" value="Saturday"> Sat</label>
+              <label><input type="checkbox" name="routine-day" value="Sunday"> Sun</label>
+            </div>
+          </fieldset>
+          <div class="routine-form-actions">
+            <button type="submit" class="secondary-button">Add weekly commitment</button>
+            <p id="routine-status" role="status" aria-live="polite">Weekly routine data stays in this browser.</p>
+          </div>
+        </form>
+        <div id="routine-list" class="routine-list" aria-label="Saved weekly activities">
+          <p class="empty-state">Add your regular activities and chores to personalize the plan.</p>
+        </div>
+      </section>
+
+      <section class="plan-section" aria-labelledby="plan-heading">
+        <div class="section-heading">
+          <div><span class="eyebrow">AUTOMATIC STUDY SCHEDULE</span><h2 id="plan-heading">Your study plan</h2></div>
+          <span id="study-plan-summary" class="muted" role="status" aria-live="polite">Upload a timetable to build your study plan.</span>
+        </div>
+        <p class="plan-note">The planner creates one 60-minute study session for each class meeting in a free slot between 07:00 and 21:00. It avoids your classes, activities, chores, and other study sessions. If a class has no end time, it is treated as a 60-minute class when checking for clashes.</p>
+        <div id="reading-schedule-list" class="reading-schedule-list"><p class="empty-state">Your generated study plan will appear here.</p></div>
+      </section>
+      <button id="clear-timetable" class="clear-button" type="button" hidden>Clear saved Study Plan timetable and routine</button>
+    </section>
+  </main>
+  <footer>
+    <a href="systems.html">Leo-Bots-Tech All Systems</a>
+    <a href="notification.html">Open the separate Notification Portal</a>
+    <span>Study timetable and routine data are stored only in this browser.</span>
+  </footer>
+</body>
+</html>

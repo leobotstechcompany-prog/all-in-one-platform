@@ -1,0 +1,67 @@
+.system-nav-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.system-nav-buttons button,.system-nav-buttons a{min-height:40px;padding:9px 13px;border:1px solid #153a32;border-radius:999px;background:#153a32;color:#fff;font:700 12px/1.2 "Segoe UI",Arial,sans-serif;white-space:nowrap}
+.system-nav-buttons button{cursor:pointer}
+.system-nav-buttons a{display:inline-flex;align-items:center;text-decoration:none}
+.system-nav-buttons button[data-navigation-target="systems.html#systems"],.system-nav-buttons a[href="systems.html#systems"]{background:#fff;color:#153a32}
+.system-nav-buttons button:hover,.system-nav-buttons a:hover{background:#245c4e;color:#fff}
+.system-nav-buttons button:focus-visible,.system-nav-buttons a:focus-visible,.theme-toggle:focus-visible{outline:3px solid #788e75;outline-offset:3px}
+.theme-toggle{min-height:40px;padding:9px 13px;border:1px solid #153a32;border-radius:999px;background:#fff;color:#153a32;font:700 12px/1.2 "Segoe UI",Arial,sans-serif;white-space:nowrap;cursor:pointer}
+.theme-toggle:hover{background:#e8f0ea}
+body[data-theme="dark"]{color-scheme:dark;background-color:#11171d!important;background-image:none!important;color:#edf2ef}
+body[data-theme="dark"] h1,body[data-theme="dark"] h2,body[data-theme="dark"] h3,body[data-theme="dark"] strong{color:#edf2ef}
+body[data-theme="dark"] p,body[data-theme="dark"] li,body[data-theme="dark"] label,body[data-theme="dark"] small,body[data-theme="dark"] .muted,body[data-theme="dark"] footer,body[data-theme="dark"] .eyebrow{color:#aab6b0}
+body[data-theme="dark"] header,body[data-theme="dark"] footer,body[data-theme="dark"] .topbar,body[data-theme="dark"] .landing-header,body[data-theme="dark"] .about-header,body[data-theme="dark"] .guide-header{border-color:#303a39}
+body[data-theme="dark"] .brand,body[data-theme="dark"] .about-brand,body[data-theme="dark"] .guide-brand,body[data-theme="dark"] .landing-brand{color:#edf2ef}
+body[data-theme="dark"] .hero-card,body[data-theme="dark"] .notice-card,body[data-theme="dark"] .upload-card,body[data-theme="dark"] .routine-form,body[data-theme="dark"] .day-group,body[data-theme="dark"] .routine-row,body[data-theme="dark"] .food-card,body[data-theme="dark"] .manager-card,body[data-theme="dark"] .sales-summary article,body[data-theme="dark"] .panel,body[data-theme="dark"] .team-card,body[data-theme="dark"] .guide-card,body[data-theme="dark"] .system,body[data-theme="dark"] .hero-art,body[data-theme="dark"] .benefit-grid article{border-color:#303a39;background:#1c2328;color:#edf2ef}
+body[data-theme="dark"] input,body[data-theme="dark"] select,body[data-theme="dark"] textarea{border-color:#40504a;background:#151c21;color:#edf2ef}
+body[data-theme="dark"] input::placeholder,body[data-theme="dark"] textarea::placeholder{color:#89958e}
+body[data-theme="dark"] a:not(.primary-button):not(.notify-button){color:#a9d8bd}
+body[data-theme="dark"] .system-nav-buttons button[data-navigation-target="systems.html#systems"],body[data-theme="dark"] .system-nav-buttons a[href="systems.html#systems"]{border-color:#40524a;background:#27332f;color:#d7e8dd}
+body[data-theme="dark"] .theme-toggle{border-color:#40524a;background:#27332f;color:#d7e8dd}
+body[data-theme="dark"] .theme-toggle:hover{background:#35443d}
+body[data-theme="dark"] .day-heading,body[data-theme="dark"] .routine-days label,body[data-theme="dark"] .reminder-status,body[data-theme="dark"] .notice{border-color:#303a39;background:#27332f;color:#d7e8dd}
+@media(max-width:520px){.system-nav-buttons{gap:6px}.system-nav-buttons button,.system-nav-buttons a,.theme-toggle{min-height:38px;padding:8px 10px;font-size:11px}}
+.mobile-nav-toggle{display:none;align-items:center;justify-content:center;gap:9px;min-height:42px;padding:9px 13px;border:1px solid #153a32;border-radius:10px;background:#153a32;color:#fff;font:700 13px/1.2 "Segoe UI",Arial,sans-serif;cursor:pointer}
+.mobile-nav-toggle:hover{background:#245c4e}
+.mobile-nav-toggle:focus-visible{outline:3px solid #788e75;outline-offset:3px}
+.mobile-nav-icon{display:grid;width:18px;gap:4px}
+.mobile-nav-icon span{display:block;height:2px;border-radius:2px;background:currentColor;transition:transform .18s ease,opacity .18s ease}
+.mobile-nav-toggle[aria-expanded="true"] .mobile-nav-icon span:first-child{transform:translateY(6px) rotate(45deg)}
+.mobile-nav-toggle[aria-expanded="true"] .mobile-nav-icon span:nth-child(2){opacity:0}
+.mobile-nav-toggle[aria-expanded="true"] .mobile-nav-icon span:last-child{transform:translateY(-6px) rotate(-45deg)}
+body[data-theme="dark"] .mobile-nav-toggle{border-color:#40524a;background:#27332f;color:#d7e8dd}
+body[data-theme="dark"] .mobile-nav-toggle:hover{background:#35443d}
+@media(max-width:760px){
+  header>.mobile-nav-toggle{display:inline-flex;margin-left:auto}
+  header>.system-nav-buttons{display:none;flex-basis:100%;width:100%;flex-direction:column;align-items:stretch;gap:8px;padding:8px 0 2px}
+  header>.system-nav-buttons.mobile-nav-open{display:flex}
+  .system-nav-buttons.mobile-nav-open>button,.system-nav-buttons.mobile-nav-open>a{width:100%;text-align:left}
+}
+@media(max-width:1000px){
+  header:not(.site-nav){height:auto;min-height:70px;flex-wrap:wrap}
+  header:not(.site-nav)>.system-nav-buttons{width:100%;flex-basis:100%}
+}
+@media(max-width:520px){
+  header:not(.site-nav)>.mobile-nav-toggle{align-self:flex-end}
+}
+.platform-account-button { position: fixed; right: 18px; bottom: 18px; z-index: 900; min-height: 44px; padding: 10px 16px; border: 1px solid #153a32; border-radius: 999px; background: #153a32; color: #fff; font: 700 12px "Segoe UI", Arial, sans-serif; box-shadow: 0 10px 24px #153a3233; cursor: pointer; }
+.platform-account-dialog { width: min(440px, calc(100% - 32px)); padding: 0; border: 0; border-radius: 14px; box-shadow: 0 24px 70px #13231e55; }
+.platform-account-dialog::backdrop { background: #10201988; }
+.platform-account-form { display: grid; gap: 14px; padding: 24px; }
+.platform-account-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.platform-account-heading h2 { margin: 5px 0 0; font: 600 24px Georgia, serif; }
+.platform-account-close { width: 36px; height: 36px; border: 0; border-radius: 50%; background: #edf1ed; color: #153a32; font-size: 20px; cursor: pointer; }
+.platform-account-tabs { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid #dfe6e1; }
+.platform-account-tabs button { padding: 10px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #66736c; font-weight: 700; cursor: pointer; }
+.platform-account-tabs button.active { border-bottom-color: #153a32; color: #153a32; }
+.platform-account-field { display: grid; gap: 6px; color: #3e4a44; font-size: 12px; font-weight: 700; }
+.platform-account-field input { width: 100%; height: 44px; padding: 9px 11px; border: 1px solid #ccd7d1; border-radius: 7px; font: 400 14px "Segoe UI", Arial, sans-serif; }
+.platform-account-status { min-height: 18px; margin: 0; color: #8a352e; font-size: 12px; }
+.platform-account-submit { height: 44px; border: 0; border-radius: 7px; background: #153a32; color: #fff; font: 700 13px "Segoe UI", Arial, sans-serif; cursor: pointer; }
+.password-input-control { position: relative; display: block; width: 100%; }
+.password-input-control input { width: 100%; padding-right: 4.25rem !important; }
+.password-visibility-toggle { position: absolute; top: 50%; right: 7px; min-width: 42px; padding: 5px 6px; transform: translateY(-50%); border: 0; border-radius: 4px; background: transparent; color: #153a32; font: 600 12px/1 "Segoe UI", Arial, sans-serif; cursor: pointer; }
+.password-visibility-toggle:hover { background: #edf3ef; }
+.password-visibility-toggle:focus-visible { outline: 2px solid #788e75; outline-offset: 1px; }
+body[data-theme="dark"] .password-visibility-toggle { color: #a9d8bd; }
+body[data-theme="dark"] .password-visibility-toggle:hover { background: #27332f; }

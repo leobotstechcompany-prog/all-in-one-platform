@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment review | Leo-Bots-Tech HND Report Builder</title>
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="admin.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div><span class="eyebrow">LEO-BOTS-TECH HND REPORT BUILDER</span><h1>Manual payment review</h1></div>
+      <div class="system-nav-buttons" role="group" aria-label="Platform navigation">
+        <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+        <button type="button" data-navigation-target="developer.html">Developer dashboard</button>
+        <button type="button" data-navigation-target="index.html">Back to Home</button>
+        <button class="theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+      </div>
+    </header>
+    <p class="muted">Check the submitted MTN transaction reference against your payment account before approving a Word download. Report content is not sent until after approval.</p>
+    <p id="page-status" class="notice" role="status" aria-live="polite"></p>
+    <section id="setup-panel" class="panel" hidden>
+      <h2>First-time CEO setup</h2>
+      <p>Create the CEO administrator account from this computer. Setup is localhost-only and closes permanently after the first admin account is created.</p>
+      <a class="admin-link-button" href="admin-setup.html">Create CEO account</a>
+    </section>
+    <form id="login-form" class="panel" hidden>
+      <h2>Administrator sign in</h2>
+      <label>Administrator email<input id="admin-email" type="email" autocomplete="username" required></label>
+      <label>Administrator password<input id="admin-password" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Sign in</button>
+      <a class="admin-link-button" href="admin-register.html">Register with an admin invitation</a>
+    </form>
+    <section id="review-panel" class="panel" hidden>
+      <section class="analytics-panel" aria-labelledby="analytics-heading">
+        <div class="panel-heading">
+          <div><h2 id="analytics-heading">Platform activity analytics</h2><p class="muted">Successful recorded actions from the last 30 days.</p></div>
+          <button id="refresh-analytics" class="secondary-button" type="button">Refresh charts</button>
+        </div>
+        <p id="analytics-status" class="muted" role="status" aria-live="polite"></p>
+        <div class="analytics-summary">
+          <article class="summary-card"><span>Recorded actions · 30 days</span><strong id="activity-total">0</strong></article>
+          <article class="summary-card"><span>Active signed-in accounts · 30 days</span><strong id="active-account-total">0</strong></article>
+        </div>
+        <div class="analytics-grid">
+          <article class="analytics-card">
+            <h3>Activity by day</h3>
+            <div id="activity-trend" class="activity-chart"></div>
+          </article>
+          <article class="analytics-card">
+            <h3>Recorded actions by type</h3>
+            <ul id="activity-types" class="activity-types"></ul>
+          </article>
+        </div>
+        <p class="muted analytics-note">Tracks account, report, payment, feedback, restaurant and study-plan actions. Passwords and report or plan contents are never logged. Page views are not counted.</p>
+      </section>
+      <section id="account-management" class="admin-management" aria-labelledby="account-management-heading">
+        <h2 id="account-management-heading">Account management</h2>
+        <p class="muted">Create regular student accounts. The account holder can sign in with the email and password entered here.</p>
+        <form id="account-create-form">
+          <label>Full name<input name="fullName" type="text" autocomplete="name" maxlength="120" required></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          <label>Initial password<input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+          <button type="submit">Create regular account</button>
+        </form>
+        <section id="admin-invite-management" class="admin-invite-management" hidden aria-labelledby="admin-invite-heading">
+          <h3 id="admin-invite-heading">Administrator invitations</h3>
+          <p class="muted">The CEO can issue up to two single-use invitations for additional administrators. Each invitation expires after seven days; share it directly with its intended recipient.</p>
+          <p id="admin-invite-slots" class="muted" role="status" aria-live="polite"></p>
+          <button id="create-admin-invite" type="button">Generate one-time invitation</button>
+          <div id="admin-invite-result" hidden>
+            <label>One-time invitation code<input id="admin-invite-code" type="text" readonly autocomplete="off"></label>
+            <button id="copy-admin-invite" class="secondary-button" type="button">Copy invitation code</button>
+          </div>
+          <p id="admin-invite-status" class="notice" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+      <div class="panel-heading"><h2>Transfer references</h2><button id="logout-button" class="secondary-button" type="button">Sign out</button></div>
+      <p class="muted">Review the transfer in your MTN account. Only approve a reference after confirming receipt of 200 XAF.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Transaction reference</th><th>Submitted</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="payment-orders"></tbody>
+        </table>
+      </div>
+      <p id="empty-orders" class="muted" hidden>No payment requests have been submitted.</p>
+    </section>
+  </main>
+  <footer><a href="index.html">Leo-Bots-Tech main system</a><span>Leo-Bots-Tech HND Report Builder · Payment review</span></footer>
+</body>
+</html>

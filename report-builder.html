@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a32">
+  <title>Leo-Bots-Tech HND Report Builder</title>
+  <link rel="icon" type="image/jpeg" href="../IMAGES/ICON.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="app.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="site-nav" id="report-sidebar">
+    <a class="brand" href="index.html" aria-label="Leo-Bots-Tech main system">
+      <img class="brand-logo" src="../IMAGES/ICON.jpg" alt="">
+      <span>Leo-Bots-Tech<small>HND REPORT BUILDER</small></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle report navigation" aria-controls="report-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+    <div class="sidebar-nav-content" id="report-navigation">
+      <div class="sidebar-label">GUIDED WORKFLOW</div>
+      <p class="sidebar-intro">Complete each report stage in order. The progress bar shows your place.</p>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="system-nav-buttons" role="group" aria-label="Platform navigation">
+        <button type="button" data-navigation-target="systems.html#systems">All Systems</button>
+        <button type="button" data-navigation-target="index.html">Home</button>
+      </div>
+      <div class="save-state"><span class="save-dot"></span><span id="save-status">Saved on this device</span></div>
+      <p>Drafts stay here. Approved Word exports are processed only after payment.</p>
+      <button class="guide-nav-link" id="open-directives" type="button">How to use</button>
+      <button class="button button-light theme-toggle" type="button" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span>
+      </button>
+      <button class="text-button" id="clear-data" type="button">Start a new report</button>
+    </div>
+  </header>
+
+  <section class="landing-page" id="home" aria-labelledby="landing-title">
+    <main class="landing-main">
+      <div class="landing-hero">
+        <div class="landing-copy">
+          <div class="eyebrow accent">YOUR INTERNSHIP, YOUR STORY</div>
+          <h1 id="landing-title">Turn your experience into a report <em>you’re proud to present.</em></h1>
+          <p>Build your HND internship report one section at a time. Your draft stays on this device, and the finished report is ready to preview and print.</p>
+          <button class="button button-dark landing-cta" id="start-report" type="button">Start your report <span aria-hidden="true">↗</span></button>
+          <div class="landing-assurance"><span class="check-icon">✓</span> No account needed <span>·</span> Draft saved in this browser</div>
+        </div>
+        <div class="landing-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sheet"><span class="art-mark">HND</span><span class="art-line line-long"></span><span class="art-line"></span><span class="art-line line-short"></span><span class="art-seal">✓</span></div>
+          <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+        </div>
+      </div>
+      <div class="landing-features">
+        <article class="landing-feature"><span class="feature-number">01</span><h2>Follow the official order</h2><p>Work through the required HND chapters, from your student profile to references and appendices.</p></article>
+        <article class="landing-feature"><span class="feature-number">02</span><h2>Write with confidence</h2><p>Clear prompts guide you to record real activities, evidence, skills and lessons from your placement.</p></article>
+        <article class="landing-feature"><span class="feature-number">03</span><h2>Preview and print</h2><p>Arrange your completed sections into a consistent, print-ready report whenever you’re ready.</p></article>
+      </div>
+      <footer class="site-footer landing-footer"><div class="system-nav-buttons" role="group" aria-label="Platform navigation"><button type="button" data-navigation-target="systems.html#systems">All Systems</button><button type="button" data-navigation-target="platform-guide.html">Platform Guide</button></div><span>Leo-Bots-Tech HND Report Builder</span><span>Drafts stay on this device. Word exports are sent for processing only after payment approval.</span></footer>
+    </main>
+  </section>
+
+  <section class="directives-page" aria-labelledby="directives-title">
+    <main class="directives-main">
+      <div class="directives-intro">
+        <div class="eyebrow accent">PLATFORM GUIDE</div>
+        <h1 id="directives-title">How to use the <em>HND Report Builder.</em></h1>
+        <p>Follow these steps to prepare your internship report. Use your own placement details and check the requirements provided by your institution before submitting.</p>
+        <button class="button button-dark" id="directives-start" type="button">Start your report <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="directives-layout">
+        <div class="directives-steps">
+          <article class="directive-card"><span class="directive-number">01</span><div><h2>Start with your profile</h2><p>Open the builder and enter your name, registration number, programme, department, institution and academic year. Choose the cover colour that matches your discipline.</p></div></article>
+          <article class="directive-card"><span class="directive-number">02</span><div><h2>Add your placement details</h2><p>Provide the organisation, location, internship dates and supervisor names. Check spellings and dates before moving on.</p></div></article>
+          <article class="directive-card"><span class="directive-number">03</span><div><h2>Complete the report sections</h2><p>Work through the front matter and report chapters in order. Use the prompts as guidance, and describe your actual duties, observations, skills and outcomes in your own words.</p></div></article>
+          <article class="directive-card"><span class="directive-number">04</span><div><h2>Add sources and supporting links</h2><p>List sources you consulted, upload genuine screenshots in Sources &amp; appendices, and add optional project links or appendix notes. Screenshots are stored on this device and added to the printed report; only include evidence you are allowed to share.</p></div></article>
+          <article class="directive-card"><span class="directive-number">05</span><div><h2>Review, preview and print</h2><p>Use Continue and Back to move through the report stages. Word and PDF choices appear at the final step. Your draft saves automatically in this browser, and incomplete drafts can still be exported after confirmation.</p></div></article>
+        </div>
+        <aside class="directives-aside">
+          <div class="directive-note"><span class="tip-label">YOUR PRIVACY</span><p>Your draft stays in this browser. If you request a paid Word download, report content and screenshots are sent to the server only after manual payment approval, used to create the file, and then discarded. Avoid entering passwords or other sensitive credentials.</p></div>
+          <div class="directive-note"><span class="tip-label">BEFORE SUBMITTING</span><p>Check your institution’s required format, page count, signatures, evidence and submission instructions. The builder helps organise a draft; it does not verify your report’s accuracy or award requirements.</p></div>
+        </aside>
+      </div>
+      <footer class="site-footer directives-footer"><div class="system-nav-buttons" role="group" aria-label="Platform navigation"><button type="button" data-navigation-target="systems.html#systems">All Systems</button><button type="button" data-navigation-target="platform-guide.html">Platform Guide</button></div><span>Leo-Bots-Tech HND Report Builder</span><span>Check your institution’s submission requirements before printing.</span></footer>
+    </main>
+  </section>
+
+  <div class="app-shell">
+    <main class="main-content">
+      <header class="topbar">
+        <span class="eyebrow">HND INTERNSHIP REPORT</span>
+        <span class="wizard-hint">Complete the stages to choose Word or PDF.</span>
+      </header>
+
+      <section class="intro">
+        <div class="intro-copy">
+          <div class="eyebrow accent">YOUR EXPERIENCE, WELL DOCUMENTED</div>
+          <h1>Build your internship<br>report, <em>one story at a time.</em></h1>
+          <p>Enter your real placement details and experiences. The Leo-Bots-Tech HND Report Builder arranges them into the HND report structure and prepares a print-ready report of at least 30 pages.</p>
+          <div class="intro-meta"><span class="check-icon">✓</span> Official HND chapter structure <span class="meta-divider">·</span> Saved privately on this device</div>
+        </div>
+        <div class="intro-card">
+          <div class="card-icon">↗</div>
+          <div class="card-kicker">REPORT LENGTH</div>
+          <div class="page-count" id="page-count">34 <span>pages</span></div>
+          <div class="progress-track"><span></span></div>
+          <p>30-page minimum layout. Add real evidence and detail before submitting.</p>
+        </div>
+      </section>
+
+      <section class="report-progress" aria-label="Report completion progress">
+        <div class="report-progress-labels"><strong id="wizard-progress-label">Step 1 of 6 · Student profile</strong><span id="wizard-progress-value">17%</span></div>
+        <div class="wizard-progress-track" id="wizard-progressbar" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" aria-valuetext="Step 1 of 6: Student profile">
+          <span id="wizard-progress-fill"></span>
+        </div>
+      </section>
+
+      <div class="content-grid">
+        <div class="form-column">
+          <section class="form-card wizard-step" id="student" data-wizard-step="0">
+            <div class="section-heading">
+              <div class="section-number">01</div>
+              <div><h2>Student profile</h2><p>Your name and academic credentials for the cover and certification.</p></div>
+            </div>
+            <div class="field-grid">
+              <label class="field field-span"><span>Full name <b>*</b></span><input data-field="studentName" autocomplete="name" placeholder="e.g. Amara N. Tanyi" required></label>
+              <label class="field"><span>Registration / matriculation number</span><input data-field="matricNumber" placeholder="e.g. HND/23/0412"></label>
+              <label class="field"><span>Qualification</span><input data-field="qualification" placeholder="e.g. Higher National Diploma"></label>
+              <label class="field"><span>Department / specialisation</span><input data-field="department" placeholder="e.g. Computer Engineering"></label>
+              <label class="field"><span>Institution</span><input data-field="institution" placeholder="e.g. Redemption Higher Institute"></label>
+              <label class="field"><span>Academic year</span><input data-field="academicYear" placeholder="e.g. 2025–2026"></label>
+              <label class="field"><span>Report cover colour</span>
+                <select data-field="coverColour">
+                  <option value="blue">Blue — Engineering & Technology</option>
+                  <option value="green">Green — Business & Home Economics</option>
+                </select>
+              </label>
+            </div>
+            <p class="field-note">These are report details, not account passwords. Never enter login credentials here.</p>
+            <div class="wizard-actions"><span></span><button class="button button-dark" type="button" data-wizard-next="1">Continue to Internship placement <span aria-hidden="true">→</span></button></div>
+          </section>
+
+          <section class="form-card wizard-step" id="placement" data-wizard-step="1" hidden>
+            <div class="section-heading">
+              <div class="section-number">02</div>
+              <div><h2>Internship placement</h2><p>Identify the organisation, placement period and supervisors.</p></div>
+            </div>
+            <div class="field-grid">
+              <label class="field"><span>Organisation</span><input data-field="organisation" placeholder="Company or institution name"></label>
+              <label class="field"><span>Location</span><input data-field="location" placeholder="Town, region, country"></label>
+              <label class="field"><span>Start date</span><input data-field="startDate" type="date"></label>
+              <label class="field"><span>End date</span><input data-field="endDate" type="date"></label>
+              <label class="field"><span>Workplace supervisor</span><input data-field="workSupervisor" placeholder="Name and title"></label>
+              <label class="field"><span>Academic supervisor</span><input data-field="academicSupervisor" placeholder="Name and title"></label>
+            </div>
+            <div class="wizard-actions"><button class="button button-light" type="button" data-wizard-back="0">← Student profile</button><button class="button button-dark" type="button" data-wizard-next="2">Continue to Front matter <span aria-hidden="true">→</span></button></div>
+          </section>
+
+          <section class="form-card wizard-step" id="front-matter" data-wizard-step="2" hidden>
+            <div class="section-heading">
+              <div class="section-number">03</div>
+              <div><h2>Front matter</h2><p>Personalise the required pages before Chapter One.</p></div>
+            </div>
+            <div class="field-grid">
+              <label class="field field-span"><span>Dedication</span><textarea data-field="dedication" rows="2" placeholder="Who would you like to dedicate this report to?"></textarea></label>
+              <label class="field field-span"><span>Acknowledgements</span><textarea data-field="acknowledgements" rows="3" placeholder="Thank the people and organisations who supported your placement."></textarea></label>
+              <label class="field field-span"><span>Executive summary</span><textarea data-field="executiveSummary" rows="4" placeholder="Summarise the placement, your main duties, skills gained and key recommendations."></textarea></label>
+              <label class="field field-span"><span>List of figures</span><textarea data-field="figuresList" rows="3" placeholder="Optional: list each figure caption and its page number, one per line."></textarea></label>
+            </div>
+            <div class="wizard-actions"><button class="button button-light" type="button" data-wizard-back="1">← Internship placement</button><button class="button button-dark" type="button" data-wizard-next="3">Continue to Report chapters <span aria-hidden="true">→</span></button></div>
+          </section>
+
+          <section class="form-card wizard-step" id="chapters" data-wizard-step="3" hidden>
+            <div class="section-heading">
+              <div class="section-number">04</div>
+              <div><h2>Report chapters</h2><p>Write from your own experience. Add specific examples, dates and evidence.</p></div>
+            </div>
+            <div class="chapter-block">
+              <div class="chapter-title"><span>CHAPTER ONE</span><h3>Introduction</h3></div>
+              <label class="field"><span>1.1 Background to the internship</span><textarea data-field="background" rows="4" placeholder="Why is internship part of your programme? Describe the context and purpose of your placement."></textarea></label>
+              <label class="field"><span>1.2 Aim and objectives</span><textarea data-field="objectives" rows="3" placeholder="State the overall aim and specific objectives of your internship."></textarea></label>
+              <label class="field"><span>1.3 Importance of internship</span><textarea data-field="importance" rows="3" placeholder="Explain the value of the placement to you, your studies and your profession."></textarea></label>
+              <label class="field"><span>1.4.1 Operational definitions</span><textarea data-field="definitions" rows="3" placeholder="Define technical terms used in this report."></textarea></label>
+              <label class="field"><span>1.4.2 List of abbreviations</span><textarea data-field="abbreviations" rows="3" placeholder="List each abbreviation and its full meaning, one per line."></textarea></label>
+            </div>
+            <div class="chapter-block">
+              <div class="chapter-title"><span>CHAPTER TWO</span><h3>Presentation of the organisation</h3></div>
+              <label class="field"><span>2.1 Historical background</span><textarea data-field="orgHistory" rows="4" placeholder="Describe the organisation's origin, development and context. Use verified information."></textarea></label>
+              <label class="field"><span>2.2 Aim and objectives</span><textarea data-field="orgObjectives" rows="3" placeholder="What are the organisation's stated aims and objectives?"></textarea></label>
+              <label class="field"><span>2.3 Organisational structure</span><textarea data-field="orgStructure" rows="4" placeholder="Describe departments, reporting lines and the functions you observed."></textarea></label>
+              <label class="field"><span>2.4 Products, services and customers</span><textarea data-field="products" rows="3" placeholder="What does the organisation provide, and who does it serve?"></textarea></label>
+            </div>
+            <div class="chapter-block">
+              <div class="chapter-title"><span>CHAPTER THREE</span><h3>Activities carried out by the intern</h3></div>
+              <label class="field"><span>3.1 Activities by week or department</span><textarea data-field="activities" rows="6" placeholder="Record your actual duties in sequence. Include dates, tools, your role and outcomes."></textarea></label>
+              <label class="field"><span>Key tasks and responsibilities</span><textarea data-field="keyTasks" rows="4" placeholder="Describe a significant task in detail: your responsibility, steps taken and result."></textarea></label>
+              <label class="field"><span>3.2 Focus area</span><textarea data-field="focusArea" rows="4" placeholder="Describe your main area of work, project or technical responsibility."></textarea></label>
+              <label class="field"><span>Work methods and tools</span><textarea data-field="workMethods" rows="4" placeholder="Explain the procedures, equipment, software or tools you used."></textarea></label>
+              <label class="field"><span>3.3 Theory and practice</span><textarea data-field="theoryPractice" rows="4" placeholder="Introduce how classroom learning connected to workplace practice."></textarea></label>
+              <label class="field"><span>3.3.1 Similarities between theory and practice</span><textarea data-field="theorySimilarities" rows="3" placeholder="Give specific examples of where practice matched what you learned."></textarea></label>
+              <label class="field"><span>3.3.2 Differences between theory and practice</span><textarea data-field="theoryDifferences" rows="3" placeholder="Describe specific differences and explain why they occurred."></textarea></label>
+              <label class="field"><span>Skills, tools and lessons learned</span><textarea data-field="skillsLearned" rows="4" placeholder="List specific skills and tools, and explain how you used or improved them."></textarea></label>
+              <label class="field"><span>Project work summary</span><textarea data-field="projectSummary" rows="4" placeholder="Describe your project, your contribution, the tools used and the outcome. Add project links below."></textarea></label>
+            </div>
+            <div class="chapter-block">
+              <div class="chapter-title"><span>CHAPTER FOUR</span><h3>Evaluation of the internship</h3></div>
+              <label class="field"><span>4.1 SWOT analysis — strengths</span><textarea data-field="strengths" rows="3" placeholder="Evidence-based strengths of the organisation and its management."></textarea></label>
+              <label class="field"><span>4.1 SWOT analysis — weaknesses</span><textarea data-field="weaknesses" rows="3" placeholder="Constructive, specific weaknesses observed during your placement."></textarea></label>
+              <label class="field"><span>4.1 SWOT analysis — opportunities</span><textarea data-field="opportunities" rows="3" placeholder="Realistic opportunities for the organisation."></textarea></label>
+              <label class="field"><span>4.1 SWOT analysis — threats</span><textarea data-field="threats" rows="3" placeholder="Relevant external threats facing the organisation."></textarea></label>
+              <label class="field"><span>4.2.1 Positive experiences</span><textarea data-field="positiveExperiences" rows="3" placeholder="Describe positive experiences and what you learned from them."></textarea></label>
+              <label class="field"><span>4.2.2 Negative experiences</span><textarea data-field="negativeExperiences" rows="3" placeholder="Describe challenging experiences constructively and explain what you learned."></textarea></label>
+              <input type="hidden" data-field="experiences">
+            </div>
+            <div class="chapter-block">
+              <div class="chapter-title"><span>CHAPTER FIVE</span><h3>Recommendations and conclusion</h3></div>
+              <label class="field"><span>5.1 Recommendations</span><textarea data-field="recommendations" rows="4" placeholder="Give practical recommendations to the organisation, institution and future interns."></textarea></label>
+              <label class="field"><span>5.2 Conclusion</span><textarea data-field="conclusion" rows="4" placeholder="Conclude with what the internship achieved and its significance to your training."></textarea></label>
+            </div>
+            <div class="wizard-actions"><button class="button button-light" type="button" data-wizard-back="2">← Front matter</button><button class="button button-dark" type="button" data-wizard-next="4">Continue to Sources &amp; appendices <span aria-hidden="true">→</span></button></div>
+          </section>
+
+          <section class="form-card wizard-step" id="sources" data-wizard-step="4" hidden>
+            <div class="section-heading">
+              <div class="section-number">05</div>
+              <div><h2>Sources & appendices</h2><p>Add references and optional links to project work or supporting evidence.</p></div>
+            </div>
+            <label class="field"><span>References</span><textarea data-field="references" rows="4" placeholder="One source per line: author/organisation, year, title, URL or publication details. Cite sources you actually used."></textarea></label>
+            <div class="evidence-section">
+              <div class="link-heading evidence-heading">
+                <div><h3>Screenshot evidence</h3><p>Add genuine screenshots to support your report. These stay on this device and print as appendix pages.</p></div>
+                <label class="button button-light button-small upload-button" for="evidence-upload">＋ Upload</label>
+              </div>
+              <input class="evidence-file-input" id="evidence-upload" type="file" accept=".png,.jpg,.jpeg,.webp,.gif,image/png,image/jpeg,image/webp,image/gif" multiple aria-label="Upload screenshot evidence">
+              <p class="evidence-status" id="evidence-status" role="status" aria-live="polite">Screenshots are stored locally in this browser.</p>
+              <div class="evidence-gallery" id="evidence-gallery"></div>
+            </div>
+            <div class="link-heading"><div><h3>Project links <span class="optional-pill">OPTIONAL</span></h3><p>Link to repositories, demos, portfolios or hosted project documents.</p></div><button class="button button-light button-small" id="add-link" type="button">＋ Add link</button></div>
+            <div id="project-links" class="project-links"></div>
+            <label class="field"><span>Appendix notes</span><textarea data-field="appendices" rows="3" placeholder="Describe supporting documents you will attach: organisation chart, timesheet, diagrams, photos, code or project evidence."></textarea></label>
+            <div class="wizard-actions"><button class="button button-light" type="button" data-wizard-back="3">← Report chapters</button><button class="button button-dark" type="button" data-wizard-next="5">Continue to Choose format <span aria-hidden="true">→</span></button></div>
+          </section>
+
+          <section class="form-card wizard-step export-step" id="export-step" data-wizard-step="5" hidden>
+            <div class="section-heading">
+              <div class="section-number">06</div>
+              <div><h2>Choose your report format</h2><p>Your draft is saved on this device. Choose how you want to export it.</p></div>
+            </div>
+            <div class="format-choice-grid">
+              <article class="format-choice">
+                <span class="eyebrow accent">FREE EXPORT</span>
+                <h3>PDF</h3>
+                <p>Open the print window and choose <strong>Save as PDF</strong>.</p>
+                <button class="button button-dark pdf-export" id="print-report" type="button" title="In the print window, choose Save as PDF." aria-label="Export report as PDF">Choose PDF</button>
+              </article>
+              <article class="format-choice">
+                <span class="eyebrow accent">PAID EXPORT</span>
+                <h3>Word DOCX</h3>
+                <p>Request payment verification for the 200 XAF export. The file is available after approval.</p>
+                <button class="button button-light word-export" id="word-export-top" type="button">Choose Word · 200 XAF</button>
+              </article>
+            </div>
+            <p class="field-note">If sections are incomplete, the builder will ask whether you want to export the draft anyway.</p>
+            <div class="wizard-actions"><button class="button button-light" type="button" data-wizard-back="4">← Sources &amp; appendices</button><span></span></div>
+          </section>
+        </div>
+
+        <aside class="guide-column">
+          <div class="guide-card">
+            <div class="guide-icon">✳</div>
+            <div class="guide-heading">THE OFFICIAL ORDER</div>
+            <ol>
+              <li>Cover page</li>              <li>Certification, dedication & acknowledgements</li><li>Executive summary & contents</li><li>List of figures</li>
+              <li>Chapter One — Introduction</li><li>Chapter Two — Organisation</li><li>Chapter Three — Intern activities</li>
+              <li>Chapter Four — Evaluation / SWOT</li><li>Chapter Five — Recommendations & conclusion</li><li>References & appendices</li>
+            </ol>
+          </div>
+          <div class="tip-card">
+            <span class="tip-label">FORMAT NOTE</span>
+            <p>The supplied format specifies <strong>14 pt</strong> text, <strong>1.5 line spacing</strong>, at least <strong>30 pages</strong>, UK English and a coloured cover (green for Business/Home Economics; blue for Engineering/Technology).</p>
+          </div>
+          <div class="tip-card privacy-card">
+            <span class="tip-label">YOUR PRIVACY</span>
+            <p>Drafts stay in this browser. For approved Word exports only, report content and screenshots are sent to the server for generation and discarded afterwards. Payment references are kept for up to 90 days. Avoid entering passwords or private credentials.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer app-footer">
+      <span>Leo-Bots-Tech HND Report Builder</span>
+      <button class="footer-guide" id="footer-guide" type="button">Platform guide</button>
+      <span>Drafts and screenshots are stored on this device.</span>
+    </footer>
+  </div>
+  <dialog class="export-dialog" id="word-dialog" aria-labelledby="word-dialog-title">
+    <div class="dialog-heading">
+      <div>
+        <div class="eyebrow accent">PAID WORD EXPORT</div>
+        <h2 id="word-dialog-title">Download the Word document</h2>
+      </div>
+      <button class="dialog-close" id="close-word-dialog" type="button" aria-label="Close">×</button>
+    </div>
+    <div class="payment-instructions" id="payment-instructions" hidden>
+      <p>Send <strong>200 XAF</strong> by MTN Mobile Money to:</p>
+      <p class="payment-number">672 828 084</p>
+      <p class="payment-recipient">VIVIAN MANYI TANYI</p>
+      <p>Enter the transfer reference below. The administrator checks payment manually. Your report and screenshots are not sent until approval.</p>
+    </div>
+    <form id="payment-request-form" class="payment-form" hidden>
+      <label class="field" for="transaction-reference">
+        <span>MTN transaction reference</span>
+        <input id="transaction-reference" name="transactionReference" required minlength="4" maxlength="120" autocomplete="off" placeholder="Reference from your payment confirmation">
+      </label>
+      <button class="button button-dark" id="submit-payment" type="submit">Request payment verification</button>
+    </form>
+    <div class="payment-order-actions" id="payment-order-actions" hidden>
+      <button class="button button-light" id="check-payment" type="button">Check approval</button>
+      <button class="button button-dark" id="download-word" type="button" hidden>Download Word document</button>
+      <button class="text-button" id="new-payment-reference" type="button" hidden>Submit a different reference</button>
+    </div>
+    <p class="payment-status" id="payment-status" role="status" aria-live="polite"></p>
+    <p class="payment-disclaimer">Word generation uses the supplied HND structure. Payment references are retained for up to 90 days; approved report content is processed only to generate the file and is not retained.</p>
+  </dialog>
+  <div id="report-output" aria-hidden="true"></div>
+</body>
+</html>

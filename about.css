@@ -1,0 +1,33 @@
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#1d2925;background:#f7f8f6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 4%,#f8e5d7 0,transparent 34rem),radial-gradient(ellipse at 12% 45%,#e0eee6 0,transparent 35rem)}
+.about-header,main,.about-footer{width:min(1120px,calc(100% - 40px));margin:auto}
+.about-header{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #e8ebe8}
+.about-brand{display:flex;align-items:center;gap:12px;color:#1d2925;text-decoration:none}
+.about-brand img{width:62px;height:62px;padding:2px;border:3px solid #d8b456;border-radius:12px;object-fit:contain;background:#fff;box-shadow:0 7px 18px #153a3233}
+.about-brand strong{font-size:16px}
+.about-brand small{display:block;margin-top:3px;color:#78827d;font-size:9px;letter-spacing:1.4px}
+main{padding:56px 0 75px}
+.about-hero{max-width:850px;padding:10px 0 46px}
+.eyebrow{color:#788e75;font-size:10px;font-weight:700;letter-spacing:1.5px}
+h1{max-width:800px;margin:15px 0;font:500 clamp(40px,6vw,64px)/1.08 Georgia,serif;letter-spacing:-1.7px}
+.about-hero p,.team-heading p{max-width:720px;color:#758079;font-size:14px;line-height:1.8}
+.team-section{padding-top:33px;border-top:1px solid #e8ebe8}
+.team-heading h2{margin:10px 0;font:500 clamp(28px,4vw,38px) Georgia,serif}
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.team-card{overflow:hidden;border:1px solid #e2e8e3;border-radius:14px;background:#fff;box-shadow:0 12px 30px #243a300d}
+.team-photo-frame{position:relative;isolation:isolate;height:294px;overflow:hidden;padding:7px;border-radius:24px 12px 24px 12px;animation:team-frame-float 4s ease-in-out infinite,team-frame-shape 7s ease-in-out infinite alternate}
+.team-photo-frame::before{position:absolute;z-index:0;inset:-70%;background:conic-gradient(from 0deg,#d8b456,#5cb3b6,#527b68,#8d78ba,#d8b456);content:"";animation:team-frame-spin 8s linear infinite}
+.team-photo-frame img{position:relative;z-index:1;display:block;width:100%;height:100%;border-radius:16px 8px 16px 8px;object-fit:cover;object-position:center 25%;background:#e8eee9}
+.team-card:nth-child(2) .team-photo-frame,.team-card:nth-child(2) .team-photo-frame::before{animation-delay:-1.6s}
+.team-card:nth-child(3) .team-photo-frame,.team-card:nth-child(3) .team-photo-frame::before{animation-delay:-3.2s}
+.team-card-copy{padding:19px;text-align:center}
+.team-card h3{margin:0;font:600 16px/1.4 "Segoe UI",Arial,sans-serif;letter-spacing:.5px}
+.team-card p{display:inline-block;margin:10px 0 0;padding:7px 10px;border-radius:999px;background:#edf3ef;color:#496c56;font-size:9px;font-weight:800;letter-spacing:.8px;line-height:1.5}
+.about-footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0;border-top:1px solid #e8ebe8;color:#89938c;font-size:11px}
+@keyframes team-frame-spin{to{transform:rotate(360deg)}}
+@keyframes team-frame-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes team-frame-shape{0%{border-radius:24px 12px 24px 12px}50%{border-radius:12px 30px 12px 30px}100%{border-radius:30px 14px 30px 14px}}
+@media(max-width:760px){.team-grid{grid-template-columns:1fr 1fr}.team-photo-frame{height:250px}}
+@media(max-width:520px){.about-header,.about-footer{width:calc(100% - 30px)}.about-header{align-items:flex-start;flex-direction:column;padding:15px 0}main{width:calc(100% - 30px)}main{padding-top:38px}.team-grid{grid-template-columns:1fr}.team-photo-frame{height:300px}.about-footer{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.team-photo-frame,.team-photo-frame::before{animation:none}}

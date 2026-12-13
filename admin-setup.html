@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First-time CEO setup | Leo-Bots-Tech</title>
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="admin-setup.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div><span class="eyebrow">LEO-BOTS-TECH ADMINISTRATION</span><h1>Create the CEO account</h1></div>
+      <a class="admin-link-button" href="admin.html">Admin sign in</a>
+    </header>
+    <section class="panel">
+      <p class="muted">This first-admin setup works only from localhost and only once. Choose your own email and password; there is no default admin password.</p>
+      <form id="admin-setup-form">
+        <label>CEO full name<input name="fullName" type="text" autocomplete="name" minlength="2" maxlength="120" required></label>
+        <label>Administrator email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>Choose a password<input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <button type="submit">Create CEO admin account</button>
+      </form>
+      <p id="admin-setup-status" class="notice" role="status" aria-live="polite"></p>
+      <a id="admin-setup-login-link" class="admin-link-button" href="admin.html" hidden>Continue to admin sign in</a>
+    </section>
+  </main>
+</body>
+</html>

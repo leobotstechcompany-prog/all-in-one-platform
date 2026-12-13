@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin invitation registration | Leo-Bots-Tech</title>
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="navigation.css">
+  <script src="admin-register.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <div><span class="eyebrow">LEO-BOTS-TECH ADMINISTRATION</span><h1>Create admin account</h1></div>
+      <a class="admin-link-button" href="admin.html">Admin sign in</a>
+    </header>
+    <section class="panel">
+      <p class="muted">Admin registration requires a single-use invitation issued by the CEO. Invitations expire after seven days. The platform allows no more than three admin accounts, including the CEO.</p>
+      <form id="admin-register-form">
+        <label>Invitation code<input name="inviteCode" type="text" autocomplete="one-time-code" minlength="64" maxlength="64" pattern="[a-fA-F0-9]{64}" required></label>
+        <label>Full name<input name="fullName" type="text" autocomplete="name" minlength="2" maxlength="120" required></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+        <button type="submit">Create admin account</button>
+      </form>
+      <p id="admin-register-status" class="notice" role="status" aria-live="polite"></p>
+      <a id="admin-login-link" class="admin-link-button" href="admin.html" hidden>Continue to admin sign in</a>
+    </section>
+  </main>
+</body>
+</html>
